@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     "Ask questions about your documents. The agent retrieves passages only when the question needs them, and shows its steps.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${sans.variable} ${mono.variable} ${serif.variable} h-full antialiased`}>
       <body className="min-h-full">{children}</body>
