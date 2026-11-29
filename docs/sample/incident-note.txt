@@ -1,0 +1,3 @@
+Indexer incident note
+
+On 12 March the indexer fell behind because a retry loop on malformed PDFs held one worker's connection pool. Queue depth passed 40000 jobs, and search results were 47 minutes stale. The mitigation is to quarantine files that fail parsing twice and cap retries at 2.
