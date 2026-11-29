@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.env
+.coverage
+htmlcov/
+backend/evals/reports/*
+!backend/evals/reports/.gitkeep
+.DS_Store
+*.tsbuildinfo
