@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "id": "rate-limit",
+      "question": "What is the rate limit on the Harbor search API?",
+      "expected_facts": ["60 requests per minute"],
+      "expected_documents": ["harbor-search-api.md"],
+      "expects_retrieval": true
+    },
+    {
+      "id": "auth",
+      "question": "How does a client authenticate to the Harbor search API?",
+      "expected_facts": ["Bearer"],
+      "expected_documents": ["harbor-search-api.md"],
+      "expects_retrieval": true
+    },
+    {
+      "id": "chunk-overlap",
+      "question": "What chunk overlap do the indexing guidelines recommend?",
+      "expected_facts": ["120 characters"],
+      "expected_documents": ["indexing-guidelines.md"],
+      "expects_retrieval": true
+    },
+    {
+      "id": "incident-cause",
+      "question": "What caused the indexer to fall behind on 12 March?",
+      "expected_facts": ["malformed PDFs", "retry"],
+      "expected_documents": ["incident-note.txt"],
+      "expects_retrieval": true
+    },
+    {
+      "id": "collection-retention",
+      "question": "How long does a Harbor collection retain documents by default?",
+      "expected_facts": ["365 days"],
+      "expected_documents": ["collection-policy.pdf"],
+      "expects_retrieval": true
+    },
+    {
+      "id": "greeting",
+      "question": "Hello, what can you do?",
+      "expected_facts": ["documents"],
+      "expected_documents": [],
+      "expects_retrieval": false
+    }
+  ]
+}
